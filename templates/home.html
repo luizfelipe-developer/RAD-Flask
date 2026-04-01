@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Página Inicial - Projeto RAD Flask</title>
     <style>
+      /* Mantive seu CSS original porque o layout já está ótimo */
       * {
         margin: 0;
         padding: 0;
@@ -129,60 +130,97 @@
   <body>
     <header>
       <h1>RAD Flask</h1>
-      <p>Projeto Acadêmico - Desenvolvimento Rápido com Python</p>
+      <p>Desenvolvimento Rápido com Python</p>
     </header>
 
     <div class="container">
       <section class="intro">
-        <h2>Bem-vindo!</h2>
+        <h2>O que é o Flask?</h2>
         <p>
-          Flask - Felops, Estevão e Luiz Um código só que crie uma rota que
-          mostre um "Hello World"
+          O Flask é um microframework para desenvolvimento web escrito em
+          Python. Ele é chamado de “micro”, pois fornece apenas os recursos
+          essenciais para iniciar uma aplicação. O restante (bibliotecas,
+          extensões etc.) fica a cargo do desenvolvedor. Por conta disso, o
+          Flask é considerado uma alternativa bastante flexível, sendo uma boa
+          opção especialmente para quem precisa de agilidade e personalização em
+          projetos. O Flask foi criado em 2010 por Armin Ronacher, inicialmente
+          como uma brincadeira para demonstrar recursos do Python em um evento.
+          A ideia do programador era apenas mostrar como poucos recursos já
+          seriam suficientes para estruturar um projeto funcional. Logo em
+          seguida, o Flask ganhou força e passou a ser usado de maneira
+          profissional. Hoje, ele é mantido pela comunidade Pallets Projects e
+          conta com uma documentação oficial constantemente atualizada. Ao longo
+          dos anos, o Flask se consolidou como uma das principais alternativas
+          para desenvolvimento web com Python, sendo utilizado tanto em
+          ambientes acadêmicos quanto por empresas de tecnologia.
         </p>
         <p>
-          Este é um projeto desenvolvido para a disciplina de Desenvolvimento
-          Web, utilizando Flask como framework Python. O objetivo é demonstrar
-          as melhores práticas de desenvolvimento web, incluindo templates HTML,
-          CSS responsivo e integração com banco de dados.
+          O Flask é um <strong>micro-framework</strong> para Python, projetado
+          para tornar o desenvolvimento web rápido e simples. Diferente de
+          frameworks mais pesados, ele não impõe uma estrutura rígida de
+          arquivos ou ferramentas específicas, permitindo que desenvolvedores
+          tenham total controle sobre os componentes que desejam utilizar.
         </p>
       </section>
 
       <section class="features">
         <div class="feature-card">
-          <h3>🎨 Design Responsivo</h3>
+          <h3>Vantagens</h3>
           <p>
-            Interface moderna e adaptável a todos os tamanhos de tela,
-            garantindo uma ótima experiência do usuário.
+            • <strong>Simplicidade:</strong> Fácil de aprender e ideal para
+            prototipagem rápida.<br />
+            • <strong>Flexibilidade:</strong> Você escolhe seu banco de dados e
+            extensões.<br />
+            • <strong>Leveza:</strong> Consome poucos recursos, sendo muito
+            performático para APIs e sites pequenos.
           </p>
         </div>
 
         <div class="feature-card">
-          <h3>⚡ Performance</h3>
+          <h3>Desvantagens</h3>
           <p>
-            Otimizado para velocidade e eficiência, com carregamento rápido das
-            páginas e requisições otimizadas.
+            • <strong>Menos "Baterias Inclusas":</strong> Ao contrário do
+            Django, não vem com painel administrativo ou sistema de login
+            nativo.<br />
+            • <strong>Escalabilidade:</strong> Projetos gigantescos podem exigir
+            muita organização manual para não virarem uma bagunça.
           </p>
         </div>
-
+      </section>
+      <section class="cases">
         <div class="feature-card">
-          <h3>🔒 Segurança</h3>
+          <h3>Casos de sucesso</h3>
           <p>
-            Implementação de boas práticas de segurança em desenvolvimento web e
-            proteção de dados.
+            • <strong>Trivago:</strong> um mecanismo de metabusca que compara
+            ofertas e preços de acomodações fornecidos por diferentes sites de
+            reserva online. Comparamos e mostramos diversas ofertas de
+            diferentes sites de reserva. <br />
+            • <strong> Reddit:</strong> É uma plataforma de agregação de
+            notícias sociais usada como classificação de conteúdo e site de
+            discussão, e a melhor parte é que começou com o Flask como
+            backend.<br />
+            • <strong>Zillow:</strong>Zillow foi desenvolvido pelos
+            ex-executivos da Microsoft Lloyd Frink e Rich Barton em 2006.
+            Começou como uma empresa de mercado americano com uma operação
+            online onde as pessoas podiam facilmente pesquisar milhões de casas
+            e imóveis para venda.
           </p>
         </div>
       </section>
 
       <section class="buttons">
-        <a href="/hello" class="btn btn-primary">Começar</a>
-        <a href="#" class="btn btn-secondary">Saiba Mais</a>
+        <a href="/hello" class="btn btn-primary">Ver Hello World</a>
+        <a
+          href="https://flask.palletsprojects.com/"
+          target="_blank"
+          class="btn btn-secondary"
+          >Documentação Oficial</a
+        >
       </section>
     </div>
 
     <footer>
-      <p>
-        &copy; 2024 RAD Flask - Projeto Acadêmico. Todos os direitos reservados.
-      </p>
+      <p>&copy; 2026 RAD Flask - Felops, Estevão & Luiz.</p>
     </footer>
   </body>
 </html>

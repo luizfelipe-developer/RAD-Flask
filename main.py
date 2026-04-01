@@ -4,6 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def index():
+    # return 'bem vindo a pagina inicial'
     return render_template('home.html')
 
 @app.route('/hello')
